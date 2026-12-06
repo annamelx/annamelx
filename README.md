@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="./banner.svg" alt="Anna Karolina — Inteligência Artificial, Desenvolvimento e Dados" />
+<img width="100%" src="./banner.svg?v=3" alt="Anna Karolina — Inteligência Artificial, Desenvolvimento e Dados" />
 
-<img width="90%" src="./intro.svg" alt="Olá, eu sou a Anna Karolina! Criando soluções com código, dados e propósito" />
+<img width="90%" src="./intro.svg?v=3" alt="Olá, eu sou a Anna Karolina! Criando soluções com código, dados e propósito" />
 
 <a href="https://github.com/annamelx"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-74369D?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/anna-karolina-melo-050a4a331/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-C858A5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
