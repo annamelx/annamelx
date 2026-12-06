@@ -14,15 +14,16 @@
 
 ## 💜 Sobre mim
 
-Sou **Anna Karolina**, estudante de **Licenciatura em Ciência da Computação na Universidade Federal da Paraíba (UFPB – Campus IV)**. Gosto de transformar ideias em sistemas que funcionam de verdade: do modelo e da arquitetura até a interface que a pessoa usa no dia a dia.
+Sou **Anna Karolina**, estudante de **Licenciatura em Ciência da Computação na Universidade Federal da Paraíba (UFPB – Campus IV)**. Trabalho com **inteligência artificial, desenvolvimento e dados**, e gosto de transformar ideias em sistemas que funcionam de verdade: do modelo e da arquitetura até a interface que a pessoa usa no dia a dia.
 
+- 🤖 **Inteligência artificial:** estou desenvolvendo um **agente de IA para a LoopElas**, que vai recomendar mentoras e oportunidades de acordo com o perfil de cada estudante. Tenho conhecimentos em **IA generativa, LLMs, agentes de IA e machine learning**.
 - 💻 **Desenvolvimento full stack:** do back-end ao front-end.
   - **Back-end:** sistemas em **Java** com arquitetura em camadas, regras de negócio, persistência, padrões de projeto (Strategy, Factory Method, Observer, Facade, Adapter) e testes com JUnit.
   - **Front-end:** sites e interfaces responsivas com **HTML, CSS e JavaScript**, além de interfaces gráficas em Java Swing.
 - 📐 **Análise e projeto de sistemas:** requisitos, casos de uso e diagramas UML.
-- 📊 **Dados & IA:** SQL, Python, Excel e Power BI, com estudos em inteligência artificial aplicada a soluções reais.
+- 📊 **Dados:** SQL, Python, Excel e Power BI para explorar, analisar e visualizar informações.
 - 👩‍💻 **Mulheres na tecnologia:** participei do **Bootcamp Woman 2026** com a LoopElas, uma plataforma de mentoria para meninas e mulheres na Computação.
-- 🌱 **Atualmente:** desenvolvendo a plataforma da Ecoanálises Policlínica e evoluindo o protótipo da LoopElas.
+- 🌱 **Atualmente:** construindo o agente de IA da LoopElas e desenvolvendo a plataforma da Ecoanálises Policlínica.
 
 ---
 
@@ -50,9 +51,9 @@ Site institucional e plataforma de agendamentos da **Ecoanálises Policlínica**
 
 ### 💜 [LoopElas](https://github.com/annamelx/LoopElas)
 
-Plataforma de **acolhimento e mentoria para meninas e mulheres na tecnologia**, criada para o **Bootcamp Woman 2026**. O protótipo tem área da estudante, área da mentora, recomendações simuladas de mentoras e modo claro/escuro.
+Plataforma de **acolhimento e mentoria para meninas e mulheres na tecnologia**, criada para o **Bootcamp Woman 2026**. O protótipo tem área da estudante, área da mentora e modo claro/escuro, e estou desenvolvendo um **agente de IA** para recomendar mentoras e oportunidades a cada estudante.
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Status-Em%20andamento-B65CAB?style=flat-square" alt="Status: em andamento" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Agente%20de%20IA-Em%20desenvolvimento-8A3FFC?style=flat-square&logo=openai&logoColor=white" alt="Agente de IA em desenvolvimento" /> <img src="https://img.shields.io/badge/Status-Em%20andamento-B65CAB?style=flat-square" alt="Status: em andamento" />
 
 ### 📦 [StockFlow](https://github.com/annamelx/StockFlow-aps)
 
