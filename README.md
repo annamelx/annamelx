@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./banner.svg" alt="Anna Karolina — Desenvolvimento Full Stack, Dados e IA" />
+<img width="100%" src="./banner.svg" alt="Anna Karolina — Inteligência Artificial, Desenvolvimento e Dados" />
 
 <img width="90%" src="./intro.svg" alt="Olá, eu sou a Anna Karolina! Criando soluções com código, dados e propósito" />
 
