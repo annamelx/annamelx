@@ -33,11 +33,7 @@ Sou **Anna Karolina**, estudante de **Licenciatura em Ciência da Computação n
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/JUnit%205-7938A4?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
-<img src="https://img.shields.io/badge/UML-9A43A0?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="UML" />
-<img src="https://img.shields.io/badge/SQL-AD4E92?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/Excel-C05A9E?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-<img src="https://img.shields.io/badge/Power%20BI-D46DA9?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
+<img src="https://img.shields.io/badge/JUnit%205-7938A4?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" /> <img src="https://img.shields.io/badge/UML-9A43A0?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="UML" /> <img src="https://img.shields.io/badge/SQL-AD4E92?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/Excel-C05A9E?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" /> <img src="https://img.shields.io/badge/Power%20BI-D46DA9?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
 
 </div>
 
@@ -55,19 +51,13 @@ Site institucional e plataforma de agendamentos da **Ecoanálises Policlínica**
 
 Plataforma de **acolhimento e mentoria para meninas e mulheres na tecnologia**, criada para o **Bootcamp Woman 2026**. O protótipo tem área da estudante, área da mentora, recomendações simuladas de mentoras e modo claro/escuro.
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Status-Em%20andamento-B65CAB?style=flat-square" alt="Status: em andamento" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Status-Em%20andamento-B65CAB?style=flat-square" alt="Status: em andamento" />
 
 ### 📦 [StockFlow](https://github.com/annamelx/StockFlow-aps)
 
 Sistema de **gestão de estoque e vendas** em **Java 21**, feito em grupo para a disciplina de Análise e Projeto de Sistemas (UFPB, 2026.2). Tem PDV, devoluções, políticas de desconto, relatórios, perfis de gerente e atendente, gravação atômica em CSV, interface gráfica em Swing e cinco padrões GoF.
 
-<img src="https://img.shields.io/badge/Java-21-7C3AED?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
-<img src="https://img.shields.io/badge/Maven-EC4899?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven" />
-<img src="https://img.shields.io/badge/JUnit%205-A855F7?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5" />
-<img src="https://img.shields.io/badge/Status-Concluído-6D28D9?style=flat-square" alt="Status: concluído" />
+<img src="https://img.shields.io/badge/Java-21-7C3AED?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" /> <img src="https://img.shields.io/badge/Maven-EC4899?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven" /> <img src="https://img.shields.io/badge/JUnit%205-A855F7?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5" /> <img src="https://img.shields.io/badge/Status-Concluído-6D28D9?style=flat-square" alt="Status: concluído" />
 
 <sub>Outros projetos em Java: [SistemaAgenda](https://github.com/annamelx/SistemaAgenda) · [SistemaAmigoSecreto](https://github.com/annamelx/SistemaAmigoSecreto) · [POO 2024.2](https://github.com/annamelx/POO-2024.2)</sub>
 
