@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./banner.svg" alt="Anna Karolina — Desenvolvimento de Software, Front-end e Análise de Dados" />
+<img width="100%" src="./banner.svg" alt="Anna Karolina — Desenvolvimento Full Stack, Dados e IA" />
 
 <img width="90%" src="./intro.svg" alt="Olá, eu sou a Anna Karolina! Criando soluções com código, dados e propósito" />
 
@@ -16,10 +16,11 @@
 
 Sou **Anna Karolina**, estudante de **Licenciatura em Ciência da Computação na Universidade Federal da Paraíba (UFPB – Campus IV)**. Gosto de transformar ideias em sistemas que funcionam de verdade: do modelo e da arquitetura até a interface que a pessoa usa no dia a dia.
 
-- 💻 **Desenvolvimento de software:** sistemas em **Java** com arquitetura em camadas, padrões de projeto (Strategy, Factory Method, Observer, Facade, Adapter) e testes com JUnit.
-- 🌐 **Front-end:** sites e protótipos responsivos com **HTML, CSS e JavaScript**.
+- 💻 **Desenvolvimento full stack:** do back-end ao front-end.
+  - **Back-end:** sistemas em **Java** com arquitetura em camadas, regras de negócio, persistência, padrões de projeto (Strategy, Factory Method, Observer, Facade, Adapter) e testes com JUnit.
+  - **Front-end:** sites e interfaces responsivas com **HTML, CSS e JavaScript**, além de interfaces gráficas em Java Swing.
 - 📐 **Análise e projeto de sistemas:** requisitos, casos de uso e diagramas UML.
-- 📊 **Dados & BI:** SQL, Python, Excel e Power BI.
+- 📊 **Dados & IA:** SQL, Python, Excel e Power BI, com estudos em inteligência artificial aplicada a soluções reais.
 - 👩‍💻 **Mulheres na tecnologia:** participei do **Bootcamp Woman 2026** com a LoopElas, uma plataforma de mentoria para meninas e mulheres na Computação.
 - 🌱 **Atualmente:** desenvolvendo a plataforma da Ecoanálises Policlínica e evoluindo o protótipo da LoopElas.
 
