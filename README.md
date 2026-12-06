@@ -53,7 +53,7 @@ Site institucional e plataforma de agendamentos da **Ecoanálises Policlínica**
 
 Plataforma de **acolhimento e mentoria para meninas e mulheres na tecnologia**, criada para o **Bootcamp Woman 2026**. O protótipo tem área da estudante, área da mentora e modo claro/escuro, e estou desenvolvendo um **agente de IA** para recomendar mentoras e oportunidades a cada estudante.
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Agente%20de%20IA-Em%20desenvolvimento-8A3FFC?style=flat-square&logo=openai&logoColor=white" alt="Agente de IA em desenvolvimento" /> <img src="https://img.shields.io/badge/Status-Em%20andamento-B65CAB?style=flat-square" alt="Status: em andamento" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Agente%20de%20IA-Em%20desenvolvimento-8A3FFC?style=flat-square" alt="Agente de IA em desenvolvimento" /> <img src="https://img.shields.io/badge/Status-Em%20andamento-B65CAB?style=flat-square" alt="Status: em andamento" />
 
 ### 📦 [StockFlow](https://github.com/annamelx/StockFlow-aps)
 
